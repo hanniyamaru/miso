@@ -670,6 +670,7 @@
 
 {id:202211035,name:"ホバーミィルAM",size:"M",cost:35,hp:20,tec:3,wlk:1,fly:-1,tgh:2}
 {id:24,name:"ホバリオンAM",cost:35,hp:20,tec:2,wlk:1,fly:1,tgh:1}
+{id:202612095,name:"ホバリオンAM2",main:{tec:100,pwr:12,shl:600,rng:350,spd:430,itv:340},tunable:{mwp:1},type:"c",size:"M",cost:95,hp:20,tec:3,wlk:1,fly:0,tgh:1,comment:["確率バーニング効果","ホバリオン・カルボ"]}
 
 {id:42,name:"ホバリオン・マグナAM",cost:40,hp:25,tec:2,fly:1,tgh:2}
 {id:110,name:"ホプリテスAM",cost:35,hp:20,tec:2,wlk:2,fly:1}
