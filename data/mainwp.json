@@ -469,7 +469,7 @@
 
 {id:118,name:"ホーミングアロー",main:{pwr:13,shl:180,rng:250,spd:320,itv:800},cost:50,type:"l",size:"M",comment:"ロビンハンターAM専用コンバージョンパーツ",slot:0}
 
-
+{id:202612091,name:"マグネESPサーチ",main:{pwr:0,shl:20,rng:0,spd:10,itv:1000},cost:40,type:"c",size:"M",comment:["☆壁越しの相手を視認可能になる","ナイア・サーバルNV専用コンバージョンパーツ"],slot:0}
 {id:1591,name:"マニモウィング@",main:{str:100,pwr:8,shl:900,rng:300,spd:400,itv:440},type:"a",size:"M",comment:["ビーム爆風100％","マニモウィング専用コンバーションパーツ"],cost:40}
 {id:20240606,name:"ムルルガルBD@2",main:{tec:100,pwr:46,shl:220,rng:350,spd:440,itv:900},cost:160,type:"c",size:"L",comment:["爆風100％","ムルルガル専用コンバージョンパーツ"]}
 {id:202502053,name:"ムルルガルBD2@2",main:{tec:100,pwr:14,shl:1200,rng:350,spd:440,itv:200},cost:130,type:"c",size:"L",comment:["減衰率？％","ムルルガル専用コンバージョンパーツ"]}
