@@ -745,6 +745,8 @@
 {id:202211035,name:"ホバーミィルHD",size:"M",cost:35,hp:20,tec:1,wlk:2,tgh:2}
 
 {id:17,name:"ホバリオンHD",cost:30,hp:15,str:1,tec:2,tgh:1}
+{id:202612095,name:"ホバリオンHD2",cost:30,hp:15,str:0,tec:2,tgh:2,comment:["カルボ"]}
+
 {id:61,name:"ホバリオン・マグナHD",cost:40,hp:25,tec:2,wlk:1,fly:1,tgh:1}
 
 {id:196,name:"ホプリテスHD",cost:40,hp:20,str:2,tec:3,wlk:-1,fly:1}
