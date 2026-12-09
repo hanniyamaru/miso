@@ -670,6 +670,7 @@
 {id:54,name:"ペルセナキアBS",cost:35,hp:20,str:-1,tec:1,wlk:2,fly:2,tgh:1,type:"s",size:"M"}
 {id:10,name:"ホバリオンBS",type:"c",cost:40,hp:25,tec:1,fly:3,tgh:1}
 {id:202507026,name:"ホバリオンBS2",type:"c",cost:35,hp:20,str:-1,tec:1,wlk:1,fly:3,tgh:1,comment:["ホバリオン・フラマ"]}
+{id:202612095,name:"ホバリオンBS3",sub:{tec:100,pwr:20,shl:160,rng:350,spd:350,itv:1000},tunable:{pwp:0},type:"c",size:"M",cost:90,hp:20,tec:2,wlk:0,fly:3,tgh:0,comment:["※炎上中の敵のみロックオン可能","ホバリオン・カルボ"]}
 
 {id:29,name:"ホバリオン・マグナBS",type:"c",cost:40,hp:25,tec:2,fly:3}
 {id:91,name:"ホプリテスBS",type:"c",cost:40,hp:25,tec:2,wlk:-1,fly:3,tgh:1}
