@@ -759,6 +759,7 @@
 {id:20230802,name:"ナイア・サーバルLG",sub:{str:100,pwr:0,shl:30,rng:100,spd:260,itv:1000},tunable:{pwp:0},size:"L",type:"c",cost:70,hp:55,str:-1,tec:1,wlk:2,fly:1,tgh:3,comment:["",""]}
 {id:11023,name:"ナイトギアHF LG",type:"c",size:"L",cost:50,hp:45,str:1,wlk:2,fly:1,tgh:2}
 
+{id:2026/12/093,name:"ハイドローラーLG",cost:45,hp:25,str:0,tec:0,wlk:3,fly:2,tgh:1,joint:{bs:1},comment:["BS接続可能","変形省略"]}
 {id:202301182,name:"バクサイガーLG",size:"L",cost:45,hp:25,str:2,wlk:3,tgh:1,comment:"Season8アリーナコイン景品"}
 {id:790,name:"ハクメンスクナLG",sub:{shl:40,rng:0,spd:150,itv:1000},type:"a",cost:105,hp:50,wlk:2,fly:3,tgh:1,comment:["◆CT6秒 ◆ブースト回復：50％","◆離陸：垂直 ◆飛行：直進+入力方向 ","因果コイン景品（32個）"]}
 {id:20221025,name:"ハザードメガトンLG",size:"L",cost:40,hp:20,str:2,tec:1,wlk:2,fly:-1,tgh:1,comment:["イベント宙域","シュタインズキューブ"]}
