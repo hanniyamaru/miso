@@ -699,7 +699,7 @@
 {id:202502054,name:"ユングヴィBS2",main:{tec:100,pwr:13,shl:480,rng:300,spd:350,itv:800},tunable:{mwp:0},cost:105,hp:20,str:-1,tec:2,wlk:0,fly:4,type:"a",size:"M",comment:["飛行ゲージ回復効果","BS@省略・武器チューン不可"]}
 
 {id:444,name:"ライオスBS",type:"l",cost:40,hp:25,str:1,fly:3,tgh:1}
-
+{id:2026129141,name:"ラノードBS",main:{tec:100,pwr:10,shl:600,rng:275,spd:350,itv:600},tunable:{mwp:1},type:"a",cost:95,hp:20,str:0,tec:0,wlk:1,fly:3,tgh:1,comment:["飛行ゲージ回収効果？",""]}
 {id:143,name:"ラムダイバーBS",sub:{shl:10,itv:500},type:"a",size:"M",cost:70,hp:25,fly:4,tgh:1,comment:["サブ：22秒","使用すると落下が低速になり、スウェーのような空中ダッシュアクションが使えるようになる。",""]}
 
 {id:5,name:"ランサーロットBS",type:"l",cost:40,hp:25,wlk:1,fly:3,tgh:1}
