@@ -712,8 +712,8 @@
 {id:202502054,name:"ユングヴィAM3",main:{tec:100,pwr:34,shl:270,rng:275,spd:440,itv:800},tunable:{mwp:1},type:"a",size:"M",cost:165,hp:20,str:-1,tec:2,wlk:0,fly:2,tgh:2,joint:{wp:0},comment:["飛行ゲージ回復効果"]}
 
 {id:525,name:"ライオスAM",cost:40,hp:25,str:1,tec:2,wlk:1,tgh:1}
-{id:2026129141,name:"ラノードAM",main:{tec:100,pwr:10,shl:1200,rng:275,spd:440,itv:240},tunable:{mwp:1},type:"a",size:"M",cost:140,hp:20,str:1,tec:2,wlk:0,fly:0,tgh:3,joint:{wp:0},comment:""}
-{id:2026129142,name:"ラノードAM2",size:"M",cost:35,hp:20,str:1,tec:2,wlk:1,fly:1,tgh:0}
+{id:202612941,name:"ラノードAM",main:{tec:100,pwr:10,shl:1200,rng:275,spd:440,itv:240},tunable:{mwp:1},type:"a",size:"M",cost:140,hp:20,str:1,tec:2,wlk:0,fly:0,tgh:3,joint:{wp:0},comment:""}
+{id:202612942,name:"ラノードAM2",size:"M",cost:35,hp:20,str:1,tec:2,wlk:1,fly:1,tgh:0}
 {id:152,name:"ラムダイバーAM",type:"lacs",size:"M",cost:35,hp:20,str:-1,wlk:2,fly:2,tgh:2}
 {id:153,name:"ラムダイバーAM2",main:{pwr:25,shl:210,rng:275,spd:485,itv:700},tunable:{mwp:1},type:"a",size:"M",cost:135,hp:20,str:-1,tec:3,wlk:1,tgh:2,joint:{wp:0}}
 {id:128,name:"ランドスAM",main:{pwr:21,shl:160,rng:330,spd:570,itv:740},tunable:{mwp:1},type:"c",cost:90,hp:25,str:-1,tec:3,wlk:2,tgh:1,comment:["チャージ　反動","ブラストレールガン",""]}
