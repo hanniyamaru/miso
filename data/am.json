@@ -553,6 +553,7 @@
 {id:202602045,name:"タッチダウナーAM",size:"M",cost:35,hp:20,str:2,tec:0,tgh:3}
 {id:61,name:"ダテマックスAM",cost:35,hp:20,str:3,tec:-1,tgh:3}
 
+{id:20261295,name:"ダルタニスAM",size:"M",type:"l",cost:55,hp:20,str:1,tec:1,wlk:2,fly:-1,tgh:2,comment:["シールド耐久値不明","無印"]}
 {id:133,name:"ダルタニスAM2",sub:{str:100,pwr:32,rng:75,spd:150,itv:1500},tunable:{pwp:1},joint:{wp:0},type:"l",cost:155,hp:20,str:2,tec:-1,wlk:3,tgh:1,comment:"シールド耐久値65"}
 {id:305,name:"ダルタニスAM3",cost:155,hp:20,str:2,tec:-1,wlk:2,tgh:2,tunable:{mwp:1,pwp:0},joint:{wp:0},main:{str:100,pwr:11,shl:280,rng:225,spd:400,itv:300},sub:{str:100,pwr:28,shl:0,rng:120,spd:350,itv:1000},comment:"シールド耐久値65"}
 {id:20261295,name:"ダルタニスAM4",sub:{str:100,pwr:30,rng:100,spd:150,itv:1000},tunable:{pwp:1},joint:{wp:0},type:"l",cost:195,hp:20,str:3,tec:-1,wlk:2,tgh:1,comment:["シールド耐久値？","無印"]}
