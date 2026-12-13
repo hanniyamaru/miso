@@ -546,7 +546,7 @@
 {id:116,name:"ダグドライバーHD",sub:{str:100,pwr:28,rng:70,spd:85,itv:1000},tunable:{pwp:1},type:"lc",cost:75,hp:20,str:2,tec:-1,wlk:1,fly:1,tgh:2}
 {id:202602045,name:"タッチダウナーHD",cost:35,hp:20,str:2,wlk:0,fly:0,tgh:3}
 {id:97,name:"ダテマックスHD",cost:40,hp:25,str:2,wlk:1,fly:-1,tgh:3}
-
+{id:20261295,name:"ダルタニスHD",cost:35,hp:20,str:1,tec:1,wlk:2,fly:2,tgh:-1,comment:["無印"]}
 {id:335,name:"ダルタニスHD2",cost:35,hp:20,str:2,tec:-1,wlk:3,fly:1}
 
 {id:202210071,name:"ツインタワードHD",main:{pwr:10,shl:760,rng:280,spd:480,itv:100,tec:100},tunable:{mwp:1},type:"c",size:"M",cost:115,hp:20,str:-1,tec:3,wlk:1,fly:1,tgh:1,comment:["ダメージ0.7倍？　爆風属性100％　チャージ有り　リンクショット対応　一斉射撃不可","※チューン・クラフト以外の射程延長効果は適用されない"]}
